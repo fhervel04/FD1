@@ -5,12 +5,12 @@ PARAGUAY
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fR3wPPM9/snt.png" group-title="Paraguay", SNT
 #EXTVLCOPT:http-referrer=https://www.snt.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://d2h2wh04y3aqtb.cloudfront.net/hls/25646ipbno2g/3_4/index.m3u8
+https://d1vvmx3cm628xj.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XJbMLjjd/EL-TRECE.png" group-title="Paraguay", EL TRECE
 #EXTVLCOPT:http-referrer=https://trece.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(fFmtk3mln8p5sHZHUt6-INbLSXRG5EpQ8PMCTxAH4YsYe3GkmdbgMkLQLgo9FF4E6wfwLQRxy2Ltjg8XDRAE0ShHKzQAzayaaEUW_FrZ-VqurVy_tFPOzM4k1AqnOCHH)/cloud/3/x9ksaba/s/live-380.m3u8
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(v7Jb_myB9dB_2JB1f2sAFTVRs10qnXAOeuJHAHTLSGESLUIipGc2YTEcRI4wIqzjFcBsdpDyAeoKgwwA3WwACvoHoc5lKigpPXTv16jv9gYMLARKvVDDAN0HBlPTwO5xk_OGmtJRdkxHY1DMAdqHfw)/cloud/3/xak2neu/s/live-480.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo Paraguay" tvg-logo="https://i.postimg.cc/tCf0stxW/telefuturo.jpg" group-title="Paraguay",Telefuturo
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py/
@@ -31,7 +31,7 @@ https://zn1tf.desdeparaguay.net/nandutitv/nandutitv_baja/chunklist_w1259956548.m
 https://copaco.desdeparaguay.net:443/rockandpoptv/rockandpoptv_baja/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5976yTN0/c9nlogo.jpg" group-title="Paraguay", C9N
-https://d174axghh54kh0.cloudfront.net/medialist_15609871089997455276_hls.m3u8
+https://d2e958tgtw8afk.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpFhDSFL/union-tv.png" group-title="Paraguay", Union TV
 #EXTVLCOPT:http-referrer=https://uniontv.com.py/
