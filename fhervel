@@ -41,7 +41,7 @@ https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/WbFqwCXX/gen.png" group-title="Paraguay",GEN TV
 #EXTVLCOPT:http-referrer=https://www.gen.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://copacogen.desdeparaguay.net/gentv/gentv_py_baja/playlist.m3u8?k=e0d4873a876a1f3711d29f3b50dbcfbd5cff869fb869eb27f319285f23df9971&exp=1796223993
+https://copacogen.desdeparaguay.net/gentv/gentv_py_baja/media_w567742537_17758.ts?k=d3714a405b4a56366c93cddf1d8d48d40547303cd2321e6f62149935d236d8fd&exp=1796243505
 
 #EXTINF:-1 tvg-id="" tvg-name="Villa Elisa TV" tvg-logo="https://i.postimg.cc/ZR5RJB0L/villa-elisa-tv.jpg" group-title="Paraguay",Villa Elisa TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
