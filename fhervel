@@ -10,7 +10,7 @@ https://d1vvmx3cm628xj.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XJbMLjjd/EL-TRECE.png" group-title="Paraguay", EL TRECE
 #EXTVLCOPT:http-referrer=https://trece.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(v7Jb_myB9dB_2JB1f2sAFTVRs10qnXAOeuJHAHTLSGESLUIipGc2YTEcRI4wIqzjFcBsdpDyAeoKgwwA3WwACvoHoc5lKigpPXTv16jv9gYMLARKvVDDAN0HBlPTwO5xk_OGmtJRdkxHY1DMAdqHfw)/cloud/3/xak2neu/s/live-480.m3u8
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(u4Yk7tZUkcg4-4aa4wLrArglBSEbokECmyyCwoVUj6hBnbhid3wlSWaFNC--SpWvcvy2Z0G8_OxvaY8t6wplQ_zXIhtHVpTlCR15FypOWdeaWRG7bF8CKGqVrd_SJyc3jLpy8JPZMC2AsQThlllnFQ)/cloud/007/3/xak2neu/s/live-720.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo Paraguay" tvg-logo="https://i.postimg.cc/tCf0stxW/telefuturo.jpg" group-title="Paraguay",Telefuturo
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py/
