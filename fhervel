@@ -55,7 +55,7 @@ https://copacogen.desdeparaguay.net/aspentv/aspentv/chunklist_w1169956216.m3u8
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/wM4D6yqG/abc-tv.jpg" group-title="Paraguay",ABC TV
 #EXTVLCOPT:http-referrer=https://www.abc.com.py/tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(DFyKzWLmG35A2OwQpmJihGwJh3M018CucTI41eTijbAZPk5H2_s0jlCdFZ0RSnXx63-wtAptubLn7BZanRa7l6M-fJNxH-KIlklRy9rEZ9lmdjC879U8-hDTCIjVSde9ad1VzMMyb7-pWOBUoWojxzyiB1Bjy8XebWdPvgI9Lf_ezgVGcKUcrld_kNZ8WCBotneCx_6emxgPJlsB9AV2hw)/cloud/010/3/x9skr3m/d/live-h264-720.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(eAMdPciW4AUBLdp-wznBeNxPio2UfG4nROyPUITqyCt_tYjrJ_pb4MrVMxlRYqALAX8e7UkdYPho2Zx49JxOw-f5yo0ouGwI3PE7t7UrBD8wL-UpI8X3Wc72PXWFgnHrgVAWoi1_GGaNuFEsKZ8hEibRALpOhSqLE6OjmUIC9hxPCMjVSqcM1zyRuR8XK4O0TJDgrRH5rOpUPzUBed9FWQ)/cloud/010/3/x9skr3m/d/live-h264-720.m3u8
 
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/xC2tFbfG/Logo-Medios-Del-Estado.png" group-title="Paraguay",Medios del Estado
 #EXTVLCOPT:http-referrer=https://mediosdelestado.gov.py/en-vivo/
