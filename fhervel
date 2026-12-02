@@ -76,3 +76,6 @@ https://live2.eu-north-1a.cf.dmcdn.net/sec2(ObECQEwfbYZ1GqdRuMoZA-PvK3qnqHCF2O-a
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gjq7zHJm/e40.png" group-title="Paraguay", E40
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/media_w531544170_5150.ts?k=cc172806c9ef2539c54e7420156aaca51be4b17888ecdb8e11fac34124d25363
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GthFDFKt/rcc.png" group-title="Paraguay", RCC
+https://copacogen.desdeparaguay.net/rcctv/rcctv/chunklist_w2141224480.m3u8?k=9ac6d3b9f439524e68401dcbc13d75c376e158d9b91660a4ecc4383006c91362
