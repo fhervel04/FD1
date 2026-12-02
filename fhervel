@@ -62,8 +62,3 @@ https://live2.eu-north-1a.cf.dmcdn.net/sec2(DFyKzWLmG35A2OwQpmJihGwJh3M018CucTI4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Saf
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386_output_0.m3u8?session=URV52cadFjK9EtHNS7Qven
 
-#EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/JnCM6KHS/america-praguay.jpg" group-title="Paraguay",America Paraguay
-#EXTVLCOPT:http-referrer=https://americatv.com.py/ver-vivo/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Saf
-https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386_output_0.m3u8?session=URV52cadFjK9EtHNS7Qven
-
