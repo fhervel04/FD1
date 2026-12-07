@@ -15,7 +15,8 @@ https://live2.eu-north-1b.cf.dmcdn.net/sec2(AyU5DOayg_noRtNp9wHcbkaIR_gEd3Wg8FLV
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo Paraguay" tvg-logo="https://i.postimg.cc/tCf0stxW/telefuturo.jpg" group-title="Paraguay",Telefuturo
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_baja/media_w1243845405_3029.ts?k=127dde3814e7e948a4c39befb525ba7fa74d2c36ab228e79189a3736a81934b1&exp=1796653607
+https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_baja/chunklist_w1243845405.m3u8?k=127dde3814e7e948a4c39befb525ba7fa74d2c36ab228e79189a3736a81934b1&exp=1796653607
+https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_baja/media_w1243845405_3055.ts?k=127dde3814e7e948a4c39befb525ba7fa74d2c36ab228e79189a3736a81934b1&exp=1796653607
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/sDCjLmMy/venus-media.jpg" group-title="Paraguay",Venus Media
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
