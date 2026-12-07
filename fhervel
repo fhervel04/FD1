@@ -42,7 +42,8 @@ https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/WbFqwCXX/gen.png" group-title="Paraguay",GEN TV
 #EXTVLCOPT:http-referrer=https://www.gen.com.py/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://copacogen.desdeparaguay.net/gentv/gentv_py_baja/media_w567742537_17758.ts?k=d3714a405b4a56366c93cddf1d8d48d40547303cd2321e6f62149935d236d8fd&exp=1796243505
+https://copacogen.desdeparaguay.net/gentv/gentv_py_baja/media_w1930416098_58830.ts?k=51662c7242f2e29c12e53cedbd919fa7f6479fb336da2e82174a5042a40516f5&exp=1796654231
+https://copacogen.desdeparaguay.net/gentv/gentv_py_baja/chunklist_w1930416098.m3u8?k=51662c7242f2e29c12e53cedbd919fa7f6479fb336da2e82174a5042a40516f5&exp=1796654231
 
 #EXTINF:-1 tvg-id="" tvg-name="Villa Elisa TV" tvg-logo="https://i.postimg.cc/ZR5RJB0L/villa-elisa-tv.jpg" group-title="Paraguay",Villa Elisa TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -56,7 +57,9 @@ https://copacogen.desdeparaguay.net/aspentv/aspentv/chunklist_w1169956216.m3u8
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/wM4D6yqG/abc-tv.jpg" group-title="Paraguay",ABC TV
 #EXTVLCOPT:http-referrer=https://www.abc.com.py/tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(eAMdPciW4AUBLdp-wznBeNxPio2UfG4nROyPUITqyCt_tYjrJ_pb4MrVMxlRYqALAX8e7UkdYPho2Zx49JxOw-f5yo0ouGwI3PE7t7UrBD8wL-UpI8X3Wc72PXWFgnHrgVAWoi1_GGaNuFEsKZ8hEibRALpOhSqLE6OjmUIC9hxPCMjVSqcM1zyRuR8XK4O0TJDgrRH5rOpUPzUBed9FWQ)/cloud/010/3/x9skr3m/d/live-h264-720.m3u8
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(Scs0gauGLscXUwGtN709E2gdt0ZwmfXkLeI9GYNavnyWvTKk3dFS_-9Ijz0_1740_H0QpfgwYx_LJ2-074Ceh7mWGThdFWdLheU6fZ9-joNhbQc-7caMv_pu6liPB_RqowLlxY6Y0hp176zOmi5lyKnnSI9zmsw9OkwAvvFEij8tdH1FDTYqf-HSHGyws1Dn5TkWvV0sKcLuMqCnR9XAIw)/cloud/008/3/x9skr3m/d/media-aac-128-4427.m4s
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(Scs0gauGLscXUwGtN709E2gdt0ZwmfXkLeI9GYNavnyWvTKk3dFS_-9Ijz0_1740_H0QpfgwYx_LJ2-074Ceh7mWGThdFWdLheU6fZ9-joNhbQc-7caMv_pu6liPB_RqowLlxY6Y0hp176zOmi5lyKnnSI9zmsw9OkwAvvFEij8tdH1FDTYqf-HSHGyws1Dn5TkWvV0sKcLuMqCnR9XAIw)/cloud/008/3/x9skr3m/d/live-aac-128.m3u8
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(Scs0gauGLscXUwGtN709E2gdt0ZwmfXkLeI9GYNavnyWvTKk3dFS_-9Ijz0_1740_H0QpfgwYx_LJ2-074Ceh7mWGThdFWdLheU6fZ9-joNhbQc-7caMv_pu6liPB_RqowLlxY6Y0hp176zOmi5lyKnnSI9zmsw9OkwAvvFEij8tdH1FDTYqf-HSHGyws1Dn5TkWvV0sKcLuMqCnR9XAIw)/cloud/008/3/x9skr3m/d/media-h264-720-4427.m4s
 
 #EXTINF:-1 tvg-id="GenTV.py" tvg-name="GEN TV" tvg-logo="https://i.postimg.cc/xC2tFbfG/Logo-Medios-Del-Estado.png" group-title="Paraguay",Medios del Estado
 #EXTVLCOPT:http-referrer=https://mediosdelestado.gov.py/en-vivo/
@@ -70,13 +73,8 @@ https://copacotf.desdeparaguay.net/npy/npy_py_alta/media_w1229138306_5054.ts?k=4
 https://live2.eu-north-1b.cf.dmcdn.net/sec2(p9troqla2XKqy0_HhGyFZrFvpO4z_nZlA4EX81_zMXtE7al6X9LIVzOWh5HuC2coxawCZKanYuxEwMYgkyqvXAwo-M1KYo8VIXQQqyyVMrGbppMwGjQR29V8bZK4A9K7azKDH2THplW3arB09HnLpAKPqyhAtmrE0IMrZ-FnuHf4dhKbzvCGlpxJtt8-KbyrfwH-EY4LRsjyOMSnAnvK_g)/cloud/002/3/xak2lou/s/media-h264-480-168231.m4s
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/k4PWjZtV/latele.jpg" group-title="Paraguay", La tele
-https://copacotf.desdeparaguay.net/latele/latele_py_alta/media_w1563864598_5109.ts?k=d64f82306e5956c0a68246195a373f92dbcde6ff579e9ced9f37c34e80c5f2dc
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/JnCM6KHS/america-praguay.jpg" group-title="Paraguay", America Paraguay
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(ObECQEwfbYZ1GqdRuMoZA-PvK3qnqHCF2O-aK39xYftM-P7kyplshNFnHxjZyXqOVmfBM_HJ1WkDC4JUW3qSXVG3YLgreYGCQAHBT2WImdLBnZ4JqSF5Fq1Q7LBgk4lmGf7h-Q6iw2qJbfWmrd4pG7foM0S0VDp6rzZLxCB-PFglP_0Mzukj3Wkl22pPrdAPrbw3wrYkiA7sK9QE490CvA)/cloud/003/3/x9lh4mu/d/live-h264-720.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjq7zHJm/e40.png" group-title="Paraguay", E40
-https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/media_w531544170_5150.ts?k=cc172806c9ef2539c54e7420156aaca51be4b17888ecdb8e11fac34124d25363
+https://copacotf.desdeparaguay.net/latele/latele_py_baja/media_w432433461_3108.ts?k=a9747519f32270dd672e65f765fdb93eb83e44a3e94b738dda771647b006f86f&exp=1796654441
+https://copacotf.desdeparaguay.net/latele/latele_py_baja/chunklist_w432433461.m3u8?k=a9747519f32270dd672e65f765fdb93eb83e44a3e94b738dda771647b006f86f&exp=1796654441
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GthFDFKt/rcc.png" group-title="Paraguay", RCC
 https://copacogen.desdeparaguay.net/rcctv/rcctv/chunklist_w2141224480.m3u8?k=9ac6d3b9f439524e68401dcbc13d75c376e158d9b91660a4ecc4383006c91362
